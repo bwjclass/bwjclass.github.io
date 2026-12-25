@@ -243,7 +243,6 @@
   $('#contact-title').textContent = D.contact.title;
   $('#contact-text').textContent = D.contact.text;
   $('#contact-mail').textContent = D.contact.email;
-  setHref('#contact-send', 'mailto:' + D.contact.email + '?subject=' + encodeURIComponent(D.contact.subject));
   setHref('#contact-ig', D.brand.instagram);
   $('#contact-copy').addEventListener('click', function () {
     var msg = $('#contact-msg');

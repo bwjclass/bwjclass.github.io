@@ -16,8 +16,7 @@ window.PORTFOLIO = {
   contact: {
     title: '함께 만들어요',
     text: '강연·연수, 집필, 방송, 교육 콘텐츠 협업 제안을 기다립니다. 메일이나 인스타그램 메시지로 편하게 보내 주세요.',
-    email: 'kg-4409@naver.com',
-    subject: '[협업 제안] '
+    email: 'kg-4409@naver.com'
   },
 
   profile: {
