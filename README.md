@@ -1,8 +1,8 @@
 # 배우자교실 작품 도감 (포트폴리오)
 
-**포트폴리오 보러 가기:** https://kg4909-design.github.io/bwj-portfolio/
+**포트폴리오 보러 가기:** https://bwjclass.github.io/
 
-**저장소:** https://github.com/kg4909-design/bwj-portfolio
+**저장소:** https://github.com/bwjclass/bwjclass.github.io
 
 게임·학급도구·업무도구와 책, 방송 출연을 모은 한 페이지 포트폴리오입니다.
 
