@@ -230,6 +230,16 @@ dd{margin:0}
 dd ul{list-style:none;margin:0;padding:0}
 dd li{padding:2px 0;line-height:1.6;word-break:keep-all}
 
+/* ---------- 협업 제안 ---------- */
+.contact{padding:34px clamp(18px,4vw,44px) 26px;background:var(--paper);color:var(--ink);border:4px solid #000;border-radius:16px;box-shadow:8px 8px 0 var(--y)}
+.contact h2{margin:0 0 8px;font:400 clamp(32px,5vw,44px)/1.2 var(--f-display);word-break:keep-all}
+.contact-text{margin:0 0 18px;max-width:38em;font-size:18px;color:#3a3a46;word-break:keep-all}
+.contact-mail{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 22px}
+.contact-mail span{padding:5px 12px 6px;background:var(--navy);color:#fff;border-radius:8px;font:400 18px/1.3 var(--f-display)}
+.contact-mail b{font-size:clamp(20px,3vw,26px);line-height:1.3;overflow-wrap:anywhere;user-select:all}
+.contact-actions{display:flex;flex-wrap:wrap;gap:14px}
+.contact-msg{min-height:1.7em;margin:14px 0 0;font-weight:700}
+
 /* ---------- 푸터 ---------- */
 .footer{max-width:1180px;margin:60px auto 0;padding:34px clamp(16px,5vw,64px) 56px;text-align:center;border-top:3px solid rgba(255,255,255,.14)}
 .footer img{width:min(300px,70vw);height:auto;margin:0 auto 14px}
@@ -275,7 +285,9 @@ dialog::backdrop{background:rgba(6,10,25,.72)}
 @media (max-width:560px){
   .topbar{gap:8px}
   .topbar nav{order:3;width:100%;justify-content:space-between}
-  .topbar nav a{flex:1;text-align:center;padding:8px 6px}
+  .topbar nav{gap:2px}
+  .topbar nav a{flex:1 1 auto;text-align:center;padding:8px 2px;font-size:17px;white-space:nowrap}
+  .contact-actions .btn{width:100%}
   .social a{font-size:16px;padding:7px 10px}
   .brand{font-size:24px}
   .bio-row{grid-template-columns:1fr;gap:6px}

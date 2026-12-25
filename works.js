@@ -12,6 +12,14 @@ window.PORTFOLIO = {
     instagram: 'https://www.instagram.com/bwj_class/'
   },
 
+  /* 협업 제안 칸 — 메일 주소와 문구는 여기서 고칩니다. 인스타그램 주소는 위 brand 의 instagram 을 씁니다. */
+  contact: {
+    title: '함께 만들어요',
+    text: '강연·연수, 집필, 방송, 교육 콘텐츠 협업 제안을 기다립니다. 메일이나 인스타그램 메시지로 편하게 보내 주세요.',
+    email: 'kg-4409@naver.com',
+    subject: '[협업 제안] '
+  },
+
   profile: {
     name: '김건',
     role: '초등교사',          // 화면에는 "배우자교실 · 초등교사 김건" 으로 나옵니다 (점·띄어쓰기는 app.js 의 '#status-name' 한 줄)

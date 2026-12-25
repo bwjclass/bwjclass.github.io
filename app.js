@@ -238,4 +238,25 @@
       el('dd', {}, [el('ul', {}, r.items.map(function (t) { return el('li', { text: t }); }))])
     ]));
   });
+
+  /* ---------- 협업 제안 ---------- */
+  $('#contact-title').textContent = D.contact.title;
+  $('#contact-text').textContent = D.contact.text;
+  $('#contact-mail').textContent = D.contact.email;
+  setHref('#contact-send', 'mailto:' + D.contact.email + '?subject=' + encodeURIComponent(D.contact.subject));
+  setHref('#contact-ig', D.brand.instagram);
+  $('#contact-copy').addEventListener('click', function () {
+    var msg = $('#contact-msg');
+    function fail() {
+      // 복사가 막힌 브라우저에서는 주소를 선택해 둔다
+      var range = document.createRange();
+      range.selectNodeContents($('#contact-mail'));
+      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      msg.textContent = '자동 복사가 막혀 있어요. 선택된 주소를 직접 복사해 주세요.';
+    }
+    if (!navigator.clipboard) { fail(); return; }
+    navigator.clipboard.writeText(D.contact.email).then(function () {
+      msg.textContent = '메일 주소를 복사했어요.';
+    }, fail);
+  });
 })();
