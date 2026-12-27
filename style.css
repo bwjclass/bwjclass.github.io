@@ -64,7 +64,7 @@ h1{margin:0;font-family:var(--f-display);font-weight:400;line-height:1.02;displa
 .acro{display:flex;flex-wrap:wrap;align-items:center;gap:8px 8px;margin:22px 0 0}
 .acro-eq{font-family:'Jua',sans-serif;font-size:18px;color:rgba(255,255,255,.8);margin-right:2px}
 .acro-chip{display:inline-block;border:3px solid #000;box-shadow:3px 3px 0 #000;padding:4px 12px 5px;font-family:'Jua',sans-serif;font-size:20px;line-height:1.2;color:#fff;word-break:keep-all}
-.acro-chip.c-g{background:var(--g)} .acro-chip.c-y{background:var(--y);color:#1a1a1a} .acro-chip.c-r{background:var(--r)} .acro-chip.c-b{background:var(--b)}
+.acro-chip.c-g{background:#3f8324} .acro-chip.c-y{background:var(--y);color:#1a1a1a} .acro-chip.c-r{background:var(--r)} .acro-chip.c-b{background:var(--b)}
 .acro-chip b{font-weight:400;font-size:1.45em;margin-right:1px;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}
 .foot-acro{font-family:'Jua',sans-serif;font-size:18px;margin:12px 0 4px}
 .overseas-link{color:inherit;font-weight:700;text-decoration:underline}
@@ -85,6 +85,8 @@ h1{margin:0;font-family:var(--f-display);font-weight:400;line-height:1.02;displa
 .btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 #000}
 .btn-y{background:var(--y)} .btn-w{background:#fff}
 .btn-cat{background:var(--cat);color:var(--ink)}
+/* 검은 글자가 잘 읽히도록 분류 색을 살짝 밝힌다. 지원하지 않는 브라우저는 위의 원래 색을 쓴다 */
+@supports (color:color-mix(in srgb,red,blue)){.btn-cat{background:color-mix(in srgb,var(--cat) 88%,#fff)}}
 .btn.small{padding:9px 14px;font-size:17px;box-shadow:4px 4px 0 #000;border-width:3px}
 
 .hero-stage{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:480px}
@@ -147,7 +149,8 @@ h1{margin:0;font-family:var(--f-display);font-weight:400;line-height:1.02;displa
   font:400 16px/1 var(--f-display);z-index:2
 }
 .grade{
-  position:absolute;right:12px;top:48px;padding:4px 10px;background:var(--y);color:#000;border:3px solid #000;border-radius:999px;
+  /* 그림 위쪽의 작품 제목을 가리지 않도록 오른쪽 아래에 둔다 */
+  position:absolute;right:12px;bottom:10px;padding:4px 10px;background:var(--y);color:#000;border:3px solid #000;border-radius:999px;
   font:400 14px/1 var(--f-display);z-index:2
 }
 .card-body{display:flex;flex-direction:column;gap:12px;padding:18px 20px 20px;flex:1}
