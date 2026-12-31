@@ -94,6 +94,19 @@ window.PORTFOLIO = {
       draft: true
     },
     {
+      id: 'class-survey',
+      category: 'class',
+      title: '우리 반 설문조사',
+      oneLine: '학생은 QR로 답하고, 답은 선생님 컴퓨터에 바로 모이는 월말·학년말 설문 앱',
+      tags: ['학급경영', '설문', '교우관계', 'QR 입장'],
+      url: 'https://kg4909-design.github.io/class-survey/',
+      thumb: 'assets/shots/class-survey.jpg',
+      what: '월말에는 마음과 친구 관계를, 학년말에는 친구와의 추억을 묻는 설문 앱이에요. 답은 외부 저장소 없이 선생님 컴퓨터에 모이고, 선생님은 관계도와 달별·학생별 모아보기로 살펴볼 수 있어요.',
+      lesson: '창의적 체험활동(자치·자율활동)의 학급 돌아보기와 상담 준비에 쓸 수 있어요.',
+      grade: '권장 3~6학년',
+      draft: true
+    },
+    {
       id: 'solomon',
       category: 'work',
       title: '솔로몬 - 학년·업무 배정 시스템',
